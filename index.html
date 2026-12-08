@@ -4,15 +4,13 @@
 	<!-- Webpage title -->
 	<title>StathisKan's Reviews</title>
 	<!-- Webpage icon-->
-	<link rel="icon" type="image/x-icon" href="images/StathisKan_reviews_icon.ico">
+	<link rel="icon" type="image/x-icon" href="icons/StathisKan_reviews_icon.ico">
 	<!-- Declaring the character encoding -->
 	<meta charset="utf-8">
 	<!-- Making the page responsive -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<!-- Loading social media icons -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 	<!-- Loading the CSS file -->
-	<link rel="stylesheet" href="styles.css">
+	<link rel="stylesheet" href="index.css">
 	<!-- Loading the Javascript files -->
 	<script src="scripts/header.js" defer></script>
 	<script src="scripts/footer.js" defer></script>
@@ -21,78 +19,77 @@
 
 <body>
 <!-- HEADER -->
-<header id="site-header" class="site-header"></header>
-
+<header class="siteHeader"></header>
 <!-- NAVIGATION MENU -->
-<div id="site-navigation-bar"></div>
+<div class="siteNavigationBar"></div>
 	
 	<hr style="height:35px; visibility:hidden;">
 
 	<!-- Articles -->
-	<div class="webpage-container">
-		<div class="gallery">				
-			<!-- One battle after another -->
-			<a href="#">
-				<div class="image-container">
-					<div class="spoiler">SPOILER ALERT!</div>
-					<div class="thumbnail-title">Is Paul Thomas Anderson's 'One battle after another' the best movie of the year?</div>
-					<img class="image-thumbnail" src="images/one_battle_after_another.jpg" alt="One_battle_after_another" width="100%">
-					<hr style="height:20px; visibility:hidden;">
-				</div>
-			</a>
-			<!-- Caught Stealing -->
-			<a href="articles/caught_stealing.html">
-				<div class="image-container">
-					<div class="spoiler">SPOILER ALERT!</div>
-					<div class="thumbnail-title">Should I watch Darren Aronofsky's 'Caught Stealing'?</div>
-					<img class="image-thumbnail" src="images/caught_stealing.jpg" alt="Caught_stealing" width="100%">
-					<hr style="height:20px; visibility:hidden;">
-				</div>
-			</a>			
-			<!-- John Woo -->
-			<a href="articles/john_woo.html">
-				<div class="image-container">
-					<div class="thumbnail-title">If you like John Woo, then you have to make a marathon</div>
-					<img class="image-thumbnail" src="images/john_woo.jpg" alt="John_Woo" width="100%">
-					<hr style="height:20px; visibility:hidden;">
-				</div>
-			</a>
-			<!-- F1 The movie -->
-			<a href="#">
-				<div class="image-container">
-					<div class="spoiler">SPOILER ALERT!</div>
-					<div class="thumbnail-title">Should I watch Joseph Kosinski's 'F1: The movie'?</div>
-					<img class="image-thumbnail" src="images/f1_the_movie.jpg" alt="F1_The_movie" width="100%">
-					<hr style="height:20px; visibility:hidden;">
-				</div>
-			</a>
-			<!-- Underated martial arts movies -->
-			<a href="#">
-				<div class="image-container">
-					<div class="thumbnail-title">15 Underated martial arts movies you should definitely watch</div>
-					<img class="image-thumbnail" src="images/underated_martial_arts.jpg" alt="Underated_martial_arts" width="100%">
-					<hr style="height:20px; visibility:hidden;">
-				</div>
-			</a>
-			<!-- Akira Kurosawa -->
-			<a href="#">
-				<div class="image-container">
-					<div class="thumbnail-title">If you love cinema you have to make an Akira Kurosawa marathon</div>
-					<img class="image-thumbnail" src="images/akira_kurosawa.jpg" alt="Underated_martial_arts" width="100%">
-					<hr style="height:20px; visibility:hidden;">
-				</div>
-			</a>
-		</div>
+	<div class="articlesContainer">
+		<!-- The running man -->
+		<a href="articles/the_running_man/index.html">
+			<div class="imageContainer">
+				<div class="thumbnailSpoiler">SPOILER ALERT!</div>
+				<div class="thumbnailTitle">'Edgar Wright's The running man, is an action movie you need to check'</div>
+				<img src="images/the_running_man.jpg" alt="The running man" width="100%">
+			</div>
+		</a>
+		<!-- One battle after another -->
+		<a href="articles/one_battle_after_another/index.html">
+			<div class="imageContainer">
+				<div class="thumbnailSpoiler">SPOILER ALERT!</div>
+				<div class="thumbnailTitle">Is Paul Thomas Anderson's 'One battle after another' the best movie of the year?</div>
+				<img src="images/one_battle_after_another.jpg" alt="One_battle_after_another" width="100%">
+			</div>
+		</a>
+		<!-- Caught Stealing -->
+		<a href="articles/caught_stealing.html">
+			<div class="imageContainer">
+				<div class="thumbnailSpoiler">SPOILER ALERT!</div>
+				<div class="thumbnailTitle">Should I watch Darren Aronofsky's 'Caught Stealing'?</div>
+				<img src="images/caught_stealing.jpg" alt="Caught_stealing" width="100%">
+			</div>
+		</a>			
+		<!-- John Woo -->
+		<a href="articles/john_woo.html">
+			<div class="imageContainer">
+				<div class="thumbnailTitle">If you like John Woo, then you have to make a marathon</div>
+				<img class="image-thumbnail" src="images/john_woo.jpg" alt="John_Woo" width="100%">
+			</div>
+		</a>
+		<!-- F1 The movie -->
+		<a href="#">
+			<div class="imageContainer">
+				<div class="thumbnailSpoiler">SPOILER ALERT!</div>
+				<div class="thumbnailTitle">Should I watch Joseph Kosinski's 'F1: The movie'?</div>
+				<img class="image-thumbnail" src="images/f1_the_movie.jpg" alt="F1_The_movie" width="100%">
+			</div>
+		</a>
+		<!-- Underated martial arts movies -->
+		<a href="#">
+			<div class="imageContainer">
+				<div class="thumbnailTitle">15 Underated martial arts movies you should definitely watch</div>
+				<img class="image-thumbnail" src="images/underated_martial_arts.jpg" alt="Underated_martial_arts" width="100%">
+			</div>
+		</a>
+		<!-- Akira Kurosawa -->
+		<a href="#">
+			<div class="imageContainer">
+				<div class="thumbnailTitle">If you love cinema you have to make an Akira Kurosawa marathon</div>
+				<img class="image-thumbnail" src="images/akira_kurosawa.jpg" alt="Underated_martial_arts" width="100%">
+			</div>
+		</a>
 	</div>
 
 <!-- FOOTER -->
-<footer id="site-footer" class="site-footer"></footer>
+<footer class="siteFooter"></footer>
 
 <script>
     window.onload = function() {
 		header_function("");
-		footer_function();
-		navigation_function("");};
+		navigation_function("");
+		footer_function("");};
 </script>
 </body>
 </html>
