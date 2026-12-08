@@ -6,9 +6,9 @@ function navigation_function(page_position) {
 			<li class="dropdown">
 				<a href="javascript:void(0)" class="dropbtn">Categories</a>
 				<div class="dropdown-content">
-					<a href="#">Should I watch?</a>
-					<a href="#">Should I start a marathon?</a>
-					<a href="#">Should I watch again?</a>
+					<a>Should I watch?</a>
+					<a>Should I start a marathon?</a>
+					<a>Should I watch again?</a>
 				</div>
 			</li>
 		</ul>
