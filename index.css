@@ -118,6 +118,7 @@ p{
 /* Footer */
 /* ------ */
 .siteFooter{
+	margin-top: 50px;
 	padding:30px;
 	background-color: var(--Graphite);
 	text-align: center;
